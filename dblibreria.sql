@@ -15,10 +15,6 @@
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 
--- Dumping database structure for dblibreria
-DROP DATABASE IF EXISTS `dblibreria`;
-CREATE DATABASE IF NOT EXISTS `dblibreria` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
-USE `dblibreria`;
 
 -- Dumping structure for table dblibreria.publicadores
 CREATE TABLE IF NOT EXISTS `publicadores` (
